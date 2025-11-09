@@ -1,0 +1,3 @@
+Expenses: 10494.0
+Income: 22387.2
+Edition{name='ed1', colored=1, amount= 2332, size= A2, paperType= 3}

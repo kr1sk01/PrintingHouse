@@ -1,0 +1,4 @@
+Expenses: 1200.0
+Income: 1824.0
+Edition{name='test1', colored=1, amount= 200, size= A2, paperType= 1}
+Edition{name='test2', colored=1, amount= 600, size= A2, paperType= 1}
